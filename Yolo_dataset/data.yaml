@@ -1,0 +1,9 @@
+names:
+- Alpha
+- Cells
+- Mito
+- Vessels
+nc: 4
+test: ../test/images
+train: /content/drive/MyDrive/BioTech/YOLOv8 custom/yolo_dataset/train/images
+val: /content/drive/MyDrive/BioTech/YOLOv8 custom/yolo_dataset/valid/images
